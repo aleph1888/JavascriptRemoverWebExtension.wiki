@@ -7,7 +7,8 @@ Developing road map:
  - KEY 7d28c145e1263dd16dd5da75b0c2136ae0621709300c3d2c57e501a99ffe171e
  - SECRET (fake) 0fb0c4561f65d53c2013c72cd2938a8fd23f7529dfd51d85472a1958db47a7e6
 
- 2.1) Visit [API DOCS](https://github.com/change/api_docs/blob/master/v1/documentation/index.md) for examples and tutorials.  
+ 2.1) Visit old PHP [API DOCS](https://github.com/change/api_docs/blob/master/v1/documentation/index.md) for examples and tutorials. 
+ 2.2) Visit the (unoficial?) Javascript [API Repository](https://github.com/vbuck/change-js-api) 
 
 
 3) Get an opened petitions list by offering *sign* button.
