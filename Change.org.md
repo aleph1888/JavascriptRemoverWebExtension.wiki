@@ -100,3 +100,5 @@ Developing road map:
 6.) Offer Organizations capabilities.
 
  6.1) [API organizations](https://github.com/change/api_docs/blob/master/v1/documentation/resources/organizations.md)
+
+7.) Test it on Firefox 45 or higher by picking proper manifest.json in your browser on url: 'about:debugging#addons'. 
