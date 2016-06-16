@@ -1,20 +1,25 @@
 Developing road map:
 
-1) Take a look to [Change.org repository on Github](https://github.com/change).
+1) Take a look to [Change.org repository on Github](https://github.com/change).  
+
 
 2) Get an API key on [developer's site](https://www.change.org/developers/api-key) to make HTTP request to their PHP server.
 
- 2.1) Visit [API DOCS](https://github.com/change/api_docs/blob/master/v1/documentation/index.md) for examples and tutorials.
+ 2.1) Visit [API DOCS](https://github.com/change/api_docs/blob/master/v1/documentation/index.md) for examples and tutorials.  
+
 
 3) Get an opened petitions list by offering *sign* button.
 
- 3.1) [API petitions](https://github.com/change/api_docs/blob/master/v1/documentation/resources/petitions.md)
+ 3.1) [API petitions](https://github.com/change/api_docs/blob/master/v1/documentation/resources/petitions.md)  
 
-4) Show signing form for a single petition.
+
+4) Show signing form for a single petition.  
+
 
 5) Offer user CRUD.
 
- 5.1) [API users](https://github.com/change/api_docs/blob/master/v1/documentation/resources/users.md)
+ 5.1) [API users](https://github.com/change/api_docs/blob/master/v1/documentation/resources/users.md)  
+
 
 6.) Offer Organizations capabilities.
 
