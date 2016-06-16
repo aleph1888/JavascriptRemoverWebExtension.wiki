@@ -1,9 +1,11 @@
 Developing road map:
 
-1) Take a look to [Change.org repository on Github](https://github.com/change).  
+1) Take a look to [Change.org repository on Github](https://github.com/change). Say hello on [Change.org developers's forum](https://groups.google.com/forum/#!forum/change-org-api).  
 
 
 2) Get an API key on [developer's site](https://www.change.org/developers/api-key) to make HTTP request to their PHP server.
+ - KEY 7d28c145e1263dd16dd5da75b0c2136ae0621709300c3d2c57e501a99ffe171e
+ - SECRET (fake) 0fb0c4561f65d53c2013c72cd2938a8fd23f7529dfd51d85472a1958db47a7e6
 
  2.1) Visit [API DOCS](https://github.com/change/api_docs/blob/master/v1/documentation/index.md) for examples and tutorials.  
 
@@ -13,7 +15,7 @@ Developing road map:
  3.1) [API petitions](https://github.com/change/api_docs/blob/master/v1/documentation/resources/petitions.md)  
 
  3.2) Use causes:
-  ***
+
   var $causes = array(
     'an' => 'Animals',
     'cj' => 'Criminal Justice',
@@ -29,12 +31,15 @@ Developing road map:
     'wr' => "Women's Rights",
     );
 
+
 4) Show signing form for a single petition.  
+
 
 
 5) Offer user CRUD.
 
  5.1) [API users](https://github.com/change/api_docs/blob/master/v1/documentation/resources/users.md)  
+
 
 
 6.) Offer Organizations capabilities.
