@@ -94,7 +94,7 @@ Developing road map:
 5) Offer user CRUD.
 
  5.1) [API users](https://github.com/change/api_docs/blob/master/v1/documentation/resources/users.md)  
-
+ 5.2) Get [**Authorization key** for user](https://github.com/change/api_docs/blob/master/v1/documentation/resources/petitions/auth_keys.md#authorization-keys-on-petitions) in order to be able to sign petitions.
 
 
 6.) Offer Organizations capabilities.
