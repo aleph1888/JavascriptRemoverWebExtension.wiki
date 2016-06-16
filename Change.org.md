@@ -7,8 +7,10 @@ Developing road map:
  - KEY 7d28c145e1263dd16dd5da75b0c2136ae0621709300c3d2c57e501a99ffe171e
  - SECRET (fake) 0fb0c4561f65d53c2013c72cd2938a8fd23f7529dfd51d85472a1958db47a7e6
 
- 2.1) Visit old PHP [API DOCS](https://github.com/change/api_docs/blob/master/v1/documentation/index.md) for examples and tutorials. 
+ 2.1) Visit old PHP [API DOCS](https://github.com/change/api_docs/blob/master/v1/documentation/index.md) for examples and tutorials.
+ 
  2.2) Visit the (unoficial?) Javascript [API Repository](https://github.com/vbuck/change-js-api) 
+
 
 
 3) Get an opened petitions list by offering *sign* button.
@@ -17,7 +19,7 @@ Developing road map:
 
  3.2) Use causes:
 
-  var $causes = array(
+    var $causes = array(
     'an' => 'Animals',
     'cj' => 'Criminal Justice',
     'ed' => 'Education',
@@ -35,7 +37,63 @@ Developing road map:
 
 4) Show signing form for a single petition.  
 
+ 4.1) Use insert script to display a known petition id:
 
+ Insert script: 
+     SCRIPT src="https://d18kwxxua7ik1y.cloudfront.net/product/embeds/v1/change-embeds.js" type="text/javascript"
+
+     <div class="change-embed-petition" data-petition-id="3960028"></div>
+
+ Embed script:
+ 
+    var ChangeEmbeds = function() {
+    return {
+    insertIframesInDivs: function() {
+      var divs = document.getElementsByClassName('change-embed-petition'),
+        i,
+        len;
+      for (i = 0, len = divs.length; i < len; i++) {
+        ChangeEmbeds.insertIframeIntoDiv(divs[i]);
+        ChangeEmbeds.setEmbedSize(divs[i], 300, 400, 600, 520, 700, 700);
+      }
+    },
+
+    insertIframeIntoDiv: function(div) {
+      //Make sure the div hasn't already received its iframe
+      if (div.getAttribute('data-iframe-loaded') === 'true') {return;}
+      var petitionId = div.getAttribute('data-petition-id');
+      if (!petitionId) {return;}
+      div.innerHTML = "<iframe class='iframe-class' width: '300px' height: '520px' src='https://www.change.org/embed/p/" +
+        petitionId + "/preview' frameborder='0'></iframe>";
+      div.setAttribute('data-iframe-loaded', 'true');
+    },
+
+    setEmbedSize: function(div, minWidth, midWidth, maxWidth, minHeight, midHeight, maxHeight) {
+      var iframe = div.getElementsByClassName('iframe-class')[0];
+      if (!iframe) return;
+      var divWidth = div.offsetWidth,
+        newHeight;
+      if (divWidth <= midWidth) {
+        newHeight = minHeight;
+        newWidth = minWidth;
+      } else if (divWidth < maxWidth) {
+        newHeight = midHeight;
+        newWidth = midWidth;
+      } else {
+        newHeight = maxHeight;
+        newWidth = maxWidth;
+      }
+      div.style.height = newHeight.toString().concat('px');
+      iframe.style.height = newHeight.toString().concat('px');
+      iframe.style.width = newWidth.toString().concat('px');
+    }
+  }
+}(); document.addEventListener("DOMContentLoaded", ChangeEmbeds.insertIframesInDivs);
+
+ Embed page sample:
+ https://www.change.org/embed/p/3960028/preview
+    
+    
 
 5) Offer user CRUD.
 
