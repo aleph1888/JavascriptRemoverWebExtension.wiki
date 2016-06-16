@@ -11,14 +11,11 @@ Developing road map:
  
  2.2) Visit the (unoficial?) Javascript [API Repository](https://github.com/vbuck/change-js-api) 
 
-
-
 3) Get an opened petitions list by offering *sign* button.
 
  3.1) [API petitions](https://github.com/change/api_docs/blob/master/v1/documentation/resources/petitions.md)  
 
  3.2) Use causes:
-
     var $causes = array(
     'an' => 'Animals',
     'cj' => 'Criminal Justice',
@@ -35,7 +32,7 @@ Developing road map:
     );
 
 
-4) Show signing form for a single petition.  
+4) Show signing form for a single petition (first go to point 5 to signin user).  
 
  4.1) Use insert script to display a known petition id:
 
@@ -92,8 +89,7 @@ Developing road map:
 
  Embed page sample:
  https://www.change.org/embed/p/3960028/preview
-    
-    
+       
 
 5) Offer user CRUD.
 
