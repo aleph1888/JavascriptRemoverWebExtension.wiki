@@ -12,6 +12,22 @@ Developing road map:
 
  3.1) [API petitions](https://github.com/change/api_docs/blob/master/v1/documentation/resources/petitions.md)  
 
+ 3.2) Use causes:
+  ***
+  var $causes = array(
+    'an' => 'Animals',
+    'cj' => 'Criminal Justice',
+    'ed' => 'Education',
+    'en' => 'Environment',
+    'gr' => 'Gay Rights',
+    'hc' => 'Health',
+    'hr' => 'Human Rights',
+    'ht' =>'Human Trafficking',
+    'im' => 'Immigrant Rights',
+    'us' => 'Poverty in America',
+    'sf' => 'Sustainable Food',
+    'wr' => "Women's Rights",
+    );
 
 4) Show signing form for a single petition.  
 
