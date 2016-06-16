@@ -6,3 +6,7 @@ Current extensions:
  - [[Change.org]]
  - [[Meetup.org]]
 
+  
+Generic help on Firefox webextensions:
+ - [MDN](https://developer.mozilla.org/en-US/Add-ons/WebExtensions)
+ - [Wiki](https://wiki.mozilla.org/WebExtensions)
