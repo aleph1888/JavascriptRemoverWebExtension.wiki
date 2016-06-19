@@ -34,7 +34,9 @@ Just as commanded above, cloned [engine/change-js-api]https://notabug.org/aleph/
 
 # Load Bar UI Content
  [engine/contentscript](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui/engine/contentscript.js)
+ [loadbar/ui.html](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui/loadbar/ui.html)
 ## Actions provided:
+[loadbar/ui.js](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui/loadbar/ui.js)
 ### Load petition form.
  **Input** *{Signer data form, petition url, submit button}*
 ### Sign petition form. 
