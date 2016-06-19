@@ -1,5 +1,9 @@
+See general overview on [[Change.org]].
+
 This is building diary. Summer 2016.
 
+Map
+==============
 ![ChangeOrgWebExt map](https://raw.githubusercontent.com/aleph1888/JavascriptRemoverWebExtension/changedotorg/change.org-inpage-toolbar-ui/changeorgwebext_map.png)
 [Source odg](https://github.com/aleph1888/JavascriptRemoverWebExtension/blob/changedotorg/change.org-inpage-toolbar-ui/changeorgwebext_map.odg).
 
