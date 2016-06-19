@@ -42,12 +42,13 @@ Say hello on [Change.org developers's forum](https://groups.google.com/forum/#!f
 ---------------------------
  4.1) Use insert script to display a known petition id:
 
-```javascript
- // Insert script: 
-     SCRIPT src="https://d18kwxxua7ik1y.cloudfront.net/product/embeds/v1/change-embeds.js" type="text/javascript"
-
+```html
+ <!-- Insert script: -->
+     <script src="https://d18kwxxua7ik1y.cloudfront.net/product/embeds/v1/change-embeds.js" type="text/javascript">
      <div class="change-embed-petition" data-petition-id="3960028"></div>
+```
 
+```javascript
  // Embed script:
  
     var ChangeEmbeds = function() {
@@ -108,4 +109,10 @@ Say hello on [Change.org developers's forum](https://groups.google.com/forum/#!f
 -----------------------------------------
  6.1) [API organizations](https://github.com/change/api_docs/blob/master/v1/documentation/resources/organizations.md)
 
-7.) Test it on Firefox 45 or higher by picking proper manifest.json in your browser on url: 'about:debugging#addons'. 
+7.) Test it on Firefox 45
+---------------------
+ or higher by picking proper manifest.json in your browser on url: 'about:debugging#addons'. 
+
+Basic on WebExtensions
+==============================
+1) You create a Port object by calling [runtime.connect()](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/Runtime/connect) or, if you are connecting to content scripts running in a tab, by calling [tabs.connect()](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/Tabs/connect).
