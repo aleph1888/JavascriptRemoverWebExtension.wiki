@@ -1,5 +1,11 @@
 This is building diary. Summer 2016.
 
+[Help here] Current break holes
+=====================
+
+1) Change.org API demands "an authorization key" to sign any petition. This is given on async callback endpoint service. ***So, how can this Firefox Webextension provide a callback?***
+See: [petitionGET(objSignatureData)](https://notabug.org/aleph/ChangeOrgWebExt/commit/7aac107a6599e0f7e3b5647783cceb0dbf479598). For now we are [followuping the request](https://github.com/vbuck/change-js-api/blob/master/examples/ChangeOrgApiPetition/getAuthorization.md#sending-a-follow-up-request).
+
 Basic on WebExtensions applied to *ChangeOrgWebExt*
 ==============================
 
