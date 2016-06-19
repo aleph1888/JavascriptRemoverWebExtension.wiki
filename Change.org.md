@@ -115,4 +115,17 @@ Say hello on [Change.org developers's forum](https://groups.google.com/forum/#!f
 
 Basic on WebExtensions
 ==============================
-1) You create a Port object by calling [runtime.connect()](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/Runtime/connect) or, if you are connecting to content scripts running in a tab, by calling [tabs.connect()](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/Tabs/connect).
+Port
+-----------
+A <code>Port</code> object provides a dedicated messaging channel between two specific endpoints.</p>
+
+<p>You can use a <code>Port</code> to communicate:</p>
+
+<ul>
+ <li>within your extension (for example, between <a href="/en-US/docs/Mozilla/Add-ons/WebExtensions/Content_scripts">content scripts</a> running in a particular tab and your extension's <a href="/en-US/Add-ons/WebExtensions/Anatomy_of_a_WebExtension#Background_scripts">background scripts</a>)</li>
+ <li>with other extensions</li>
+ <li>with web pages.</li>
+</ul>
+
+<p>You create a <code>Port</code> object by calling <a href="/en-US/docs/Mozilla/Add-ons/WebExtensions/API/Runtime/connect" title="Attempts to connect listeners within an extension (such as the background page), or other extensions. This is useful for content scripts connecting to their extension processes and extension communication."><code>runtime.connect()</code></a> or, if you are connecting to content scripts running in a tab, by calling <a href="/en-US/docs/Mozilla/Add-ons/WebExtensions/API/Tabs/connect" title="Connects to the content script(s) in the specified tab. The runtime.onConnect event is fired in each content script running in the specified tab for the current extension. For more details, see content script messaging."><code>tabs.connect()</code></a>.</p>
+ You create a Port object by calling [runtime.connect()](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/Runtime/connect) or, if you are connecting to content scripts running in a tab, by calling [tabs.connect()](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/Tabs/connect). <p>The other end can listen for the new port using <a href="/en-US/docs/Mozilla/Add-ons/WebExtensions/API/Runtime/onConnect" title="Fired when a connection is made from either an extension process or a content script."><code>runtime.onConnect</code></a> for intra-extension ports, or <a href="/en-US/docs/Mozilla/Add-ons/WebExtensions/API/Runtime/onConnectExternal" title="Fired when a connection is made from another extension."><code>runtime.onConnectExternal</code></a> for extension-to-extension or page-to-extension ports.</p>
