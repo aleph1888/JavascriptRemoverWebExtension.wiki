@@ -1,12 +1,15 @@
 **Current developing space**
+======================
 [Branch changedotorg](https://github.com/aleph1888/JavascriptRemoverWebExtension/tree/changedotorg) from current repository has been moved to [notabug/aleph/ChangeOrgWebExt](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg), same branch; this is due [techy considerations about not using github](https://libreboot.org/github/).
 
 Developing road map:
-
-1) Take a look to [Change.org repository on Github](https://github.com/change). Say hello on [Change.org developers's forum](https://groups.google.com/forum/#!forum/change-org-api).  
-
+===========================
+1) Take a look to [Change.org repository on Github](https://github.com/change)
+-----------------------
+Say hello on [Change.org developers's forum](https://groups.google.com/forum/#!forum/change-org-api).  
 
 2) Get an API key on [developer's site](https://www.change.org/developers/api-key) to make HTTP request to their PHP server.
+-----------------
  - KEY 7d28c145e1263dd16dd5da75b0c2136ae0621709300c3d2c57e501a99ffe171e
  - SECRET (fake) 0fb0c4561f65d53c2013c72cd2938a8fd23f7529dfd51d85472a1958db47a7e6
 
@@ -15,7 +18,7 @@ Developing road map:
  2.2) Visit the (unoficial?) Javascript [API Repository](https://github.com/vbuck/change-js-api) 
 
 3) Get an opened petitions list by offering *sign* button.
-
+----------------------------------
  3.1) [API petitions](https://github.com/change/api_docs/blob/master/v1/documentation/resources/petitions.md)  
 
  3.2) Use causes:
@@ -36,7 +39,7 @@ Developing road map:
 
 
 4) Show signing form for a single petition (first go to point 5 to signin user).  
-
+---------------------------
  4.1) Use insert script to display a known petition id:
 
  Insert script: 
@@ -95,13 +98,13 @@ Developing road map:
        
 
 5) Offer user CRUD.
-
+------------------------------
  5.1) [API users](https://github.com/change/api_docs/blob/master/v1/documentation/resources/users.md)  
  5.2) Get [**Authorization key** for user](https://github.com/change/api_docs/blob/master/v1/documentation/resources/petitions/auth_keys.md#authorization-keys-on-petitions) in order to be able to sign petitions.
 
 
 6.) Offer Organizations capabilities.
-
+-----------------------------------------
  6.1) [API organizations](https://github.com/change/api_docs/blob/master/v1/documentation/resources/organizations.md)
 
 7.) Test it on Firefox 45 or higher by picking proper manifest.json in your browser on url: 'about:debugging#addons'. 
