@@ -22,6 +22,7 @@ Say hello on [Change.org developers's forum](https://groups.google.com/forum/#!f
  3.1) [API petitions](https://github.com/change/api_docs/blob/master/v1/documentation/resources/petitions.md)  
 
  3.2) Use causes:
+```java
     var $causes = array(
     'an' => 'Animals',
     'cj' => 'Criminal Justice',
@@ -36,18 +37,18 @@ Say hello on [Change.org developers's forum](https://groups.google.com/forum/#!f
     'sf' => 'Sustainable Food',
     'wr' => "Women's Rights",
     );
-
-
+```
 4) Show signing form for a single petition (first go to point 5 to signin user).  
 ---------------------------
  4.1) Use insert script to display a known petition id:
 
- Insert script: 
+```javascript
+ // Insert script: 
      SCRIPT src="https://d18kwxxua7ik1y.cloudfront.net/product/embeds/v1/change-embeds.js" type="text/javascript"
 
      <div class="change-embed-petition" data-petition-id="3960028"></div>
 
- Embed script:
+ // Embed script:
  
     var ChangeEmbeds = function() {
     return {
@@ -92,7 +93,7 @@ Say hello on [Change.org developers's forum](https://groups.google.com/forum/#!f
     }
   }
 }(); document.addEventListener("DOMContentLoaded", ChangeEmbeds.insertIframesInDivs);
-
+```
  Embed page sample:
  https://www.change.org/embed/p/3960028/preview
        
