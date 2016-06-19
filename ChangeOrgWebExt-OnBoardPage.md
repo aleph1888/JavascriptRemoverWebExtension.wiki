@@ -54,7 +54,9 @@ Just as commanded above, cloned [engine/change-js-api](https://notabug.org/aleph
 ## Blocks:
 
 ### Load petitions list.
+
 ```javascript
+
 var client=new ChangeOrgApiClient({
 	api_key	: 'YOUR_API_KEY',
 	secret 	: 'YOUR_SECRET_KEY'
@@ -77,6 +79,7 @@ petition.getPetitions({
 
 ### Load a single petition by url
 
+```javascript
 petition.getPetitionId('http://www.change.org/petitions/save-the-clock-tower',function(response) {
 	console.log(JSON.stringify(response.getData()));
 });
@@ -86,6 +89,7 @@ petition.getPetitionId('http://www.change.org/petitions/save-the-clock-tower',fu
 ```
 
 ### Authorize and sign
+
 ```javascript
 var client=new ChangeOrgApiClient({
 	api_key	: 'YOUR_API_KEY',
