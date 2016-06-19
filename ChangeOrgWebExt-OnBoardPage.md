@@ -47,13 +47,81 @@ Just as commanded above, cloned [engine/change-js-api](https://notabug.org/aleph
 
 # Load Bar UI Content
  [engine/contentscript](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui/engine/contentscript.js)
- [loadbar/ui.html](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui/loadbar/ui.html)
-## Actions provided:
-[loadbar/ui.js](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui/loadbar/ui.js)
+- [loadbar/ui.html](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui/loadbar/ui.html)
+-[loadbar/ui.css](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui/loadbar/ui.css)
+- [loadbar/ui.js](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui/loadbar/ui.js)
+## Blocks:
+
 ### Load petition form.
- **Input** *{Signer data form, petition url, submit button}*
-### Sign petition form. 
-**Input** *{signer authorization key, petition signin form, submit}*
+```javascript
+var client=new ChangeOrgApiClient({
+	api_key	: 'YOUR_API_KEY',
+	secret 	: 'YOUR_SECRET_KEY'
+});
+
+var petition=new ChangeOrgApiPetition(client);
+
+petition.setCallback(function(response) {
+	console.log(JSON.stringify(response.getData()));
+});
+
+petition.getPetitions({
+	petition_ids: '1234567,7654321',
+	fields: 'title'
+});
+
+// Console Output:
+// {"page":1,"prev_page_endpoint":null,"next_page_endpoint":null,"total_pages":1,"petitions":[{"title":"A Petition to Petition"},{"title":"Save the Clock Tower!"}]} 
+```
+
+### Authorize and sign
+```javascript
+var client=new ChangeOrgApiClient({
+	api_key	: 'YOUR_API_KEY',
+	secret 	: 'YOUR_SECRET_KEY'
+});
+
+var petition=new ChangeOrgApiPetition(client);
+var auth=petition.getAuthorization();
+
+auth.setPetitionId(1234567)
+	.setRequesterEmail('requester@gmail.com')
+	.setSource('http://www.myblog.com/sign-the-petition')
+	.setSourceDescription('My Blog')
+	.setCallback(function(response) {
+
+		console.log(JSON.stringify(response.getData()));
+
+		if(response.getData('status')=='granted') {
+			petition.addSignature({
+				petition_id 	: 1234567,
+				auth_key 		: response.getData('auth_key'),
+				source 			: 'http://www.myblog.com/sign-the-petition',
+				email 			: 'requester@gmail.com',
+				first_name 		: 'John',
+				last_name 		: 'Doe',
+				address 		: '123 Any St.',
+				city 			: 'Beverly Hills',
+				state_province 	: 'CA',
+				postal_code 	: '90210',
+				country_code 	: 'US',
+				phone 			: '5555555555',
+				reason 			: 'I support this petition!',
+				hidden 			: true
+			},function(response) {
+				console.log(JSON.stringify(response.getData()));
+			});
+		}
+
+	});
+
+auth.authorize();
+
+// Console Output:
+// {"auth_key":"YOUR_AUTH_KEY","petition_id":1234567,"requester_email":"...","source":"...","source_description":"...","status":"granted","result":"success"}
+// {"result":"failure","messages":["user has already signed the petition"]}
+```
+
 
 # Port transmision sequence
 ## User shows...
