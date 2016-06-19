@@ -50,6 +50,7 @@ Just as commanded above, cloned [engine/change-js-api](https://notabug.org/aleph
 - [loadbar/ui.html](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui/loadbar/ui.html)
 -[loadbar/ui.css](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui/loadbar/ui.css)
 - [loadbar/ui.js](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui/loadbar/ui.js)
+
 ## Blocks:
 
 ### Load petition form.
@@ -122,18 +123,32 @@ auth.authorize();
 // {"result":"failure","messages":["user has already signed the petition"]}
 ```
 
-
 # Port transmision sequence
-## User shows...
-... **ChangeOrgWebExt Load Bar** (A) by clicking on **browser toolbar button** (B).
-## User fills...
+
+- User shows...
+
+... **ChangeOrgWebExt Load Bar** (A) by clicking on **browser toolbar button** (B). 
+
+
+- User fills...
+
 ... **petition load form** (C) and *submits* (1).
-## **Background** (D) receives... 
+
+
+- **Background** (D) receives... 
+
 ... *order to load petition* (2). *Swipes to API Change.org server* (2.1) and messages **contentscript** (E) with *petition signin form data* (2.2) and proper *authorization key* (2.2).
-## User gets...
+
+
+- User gets...
+
 ... data on **petition sign form** (F). Submits *signin order* (3).
-## **Background** receives...
+
+
+- **Background** receives...
+
 ... *order to sign petition* (4). Swipes to API Change.org server and messages **contentscript** to *reset the forms* (5) and notify commit.
+
 
 THINGS AND MODULES
 ===============
