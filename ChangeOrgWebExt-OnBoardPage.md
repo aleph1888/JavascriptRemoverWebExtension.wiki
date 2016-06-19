@@ -53,7 +53,7 @@ Just as commanded above, cloned [engine/change-js-api](https://notabug.org/aleph
 
 ## Blocks:
 
-### Load petition form.
+### Load petitions list.
 ```javascript
 var client=new ChangeOrgApiClient({
 	api_key	: 'YOUR_API_KEY',
@@ -73,6 +73,16 @@ petition.getPetitions({
 
 // Console Output:
 // {"page":1,"prev_page_endpoint":null,"next_page_endpoint":null,"total_pages":1,"petitions":[{"title":"A Petition to Petition"},{"title":"Save the Clock Tower!"}]} 
+```
+
+### Load a single petition by url
+
+petition.getPetitionId('http://www.change.org/petitions/save-the-clock-tower',function(response) {
+	console.log(JSON.stringify(response.getData()));
+});
+
+// Console Output:
+// {"result":"success","petition_id":1234567} 
 ```
 
 ### Authorize and sign
@@ -150,3 +160,45 @@ auth.authorize();
 ... *order to sign petition* (4). Swipes to API Change.org server and messages **contentscript** to *reset the forms* (5) and notify commit.
 
 
+UI Layout
+===========================
+
+- Header. **Height = 50%**
+- Signer data form & petition search bar. **Height = 10%**.
+- Petition widget. **Height = 40%**.
+
+Header
+-----------------
+Petitions list. Dropdown.
+
+Elements:
+- List: Petitions (one page).
+- Paragraph: Pager buttons.
+
+Events:
+- Message: == > 'list-load-pick'
+
+
+Signer data form & petition search bar
+----------------------
+Load petition url from Change.org API, while prepares *authorization key* with signer data form.
+
+Elements:
+- Form: SignerData {email, firstName...}
+- Input Url: PetitionUrl
+- Input Submit: Send data.
+
+Events:
+- Message: ==> button-load-click
+
+Petition widget
+---------------
+Sign petition form.
+
+Elements:
+- Form (readonly): PetitionsData {title, pic, description, ...}
+- Form: SignData {signer, key, reasons,...}
+- Input Submit: Sign petition.
+
+Events:
+- Message ==> button-sign-click
