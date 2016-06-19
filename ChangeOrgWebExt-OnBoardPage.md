@@ -150,22 +150,3 @@ auth.authorize();
 ... *order to sign petition* (4). Swipes to API Change.org server and messages **contentscript** to *reset the forms* (5) and notify commit.
 
 
-THINGS AND MODULES
-===============
-- **ChangeOrgWebExt Load Bar** (A)
-- **browser toolbar button** (B)
-- **petition load form** (C) 
-- **background** (D) 
-- **contentscript** (E) 
-- **petition sign form** (F) 
-
-ACTIONS & PROCESS DATA
-===========
-- submits (1)
-- *order to load petition* (2) 
-- swipes to API Change.org server (2.1)
-- *petition signin form data* (2.2)
-- *authorization key* (2.2)
-- submits *signin order* (3)
-- *order to sign petition* (4) 
-- swipes to API Change.org server and messages **contentscript** to *reset the forms* and notify commit.(5)
