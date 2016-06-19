@@ -43,28 +43,33 @@ Just as commanded above, cloned [engine/change-js-api]https://notabug.org/aleph/
 **Input** *{signer authorization key, petition signin form, submit}*
 
 # Port transmision sequence
-## User shows **ChangeOrgWebExt Load Bar** (A) by clicking on **browser toolbar button** (B).
-## User fills **petition load form** (C) and submits (1).
-## **Background** (D) receives *order to load petition* (2). **Swipes to API Change.org server** (2.1) and messages **contentscript** (E) with ***petition signin form data*** (2.2) and proper ***authorization key*** (2.2).
-## User gets data on **petition sign form** (F). Submits **signin order** (3).
-## **Background** receives *order to sign petition* (4). Swipes to API Change.org server and messages **contentscript** to *reset the forms* (5) and notify commit.
+## User shows...
+... **ChangeOrgWebExt Load Bar** (A) by clicking on **browser toolbar button** (B).
+## User fills...
+... **petition load form** (C) and submits (1).
+## **Background** (D) receives... 
+... *order to load petition* (2). **Swipes to API Change.org server** (2.1) and messages **contentscript** (E) with ***petition signin form data*** (2.2) and proper ***authorization key*** (2.2).
+## User gets...
+... data on **petition sign form** (F). Submits **signin order** (3).
+## **Background** receives...
+... *order to sign petition* (4). Swipes to API Change.org server and messages **contentscript** to *reset the forms* (5) and notify commit.
 
 THINGS AND MODULES
 ===============
-**ChangeOrgWebExt Load Bar** (A)
-**browser toolbar button** (B)
-**petition load form** (C) 
-**Background** (D) 
-**contentscript** (E) 
-**petition sign form** (F). 
+- **ChangeOrgWebExt Load Bar** (A)
+- **browser toolbar button** (B)
+- **petition load form** (C) 
+- **background** (D) 
+- **contentscript** (E) 
+- **petition sign form** (F) 
 
 ACTIONS
 ===========
-submits (1).
-*order to load petition* (2) 
-Swipes to API Change.org server (2.1)
-***petition signin form data*** (2.2)
-***authorization key*** (2.2)
-Submits **signin order** (3).
-*order to sign petition* (4). 
-Swipes to API Change.org server and messages **contentscript** to *reset the forms* (5) and notify commit.
+- submits (1)
+- *order to load petition* (2) 
+- swipes to API Change.org server (2.1)
+- ***petition signin form data*** (2.2)
+- ***authorization key*** (2.2)
+- submits **signin order** (3)
+- *order to sign petition* (4) 
+- swipes to API Change.org server and messages **contentscript** to *reset the forms* and notify commit.(5)
