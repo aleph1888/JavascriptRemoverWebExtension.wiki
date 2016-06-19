@@ -178,6 +178,7 @@ UI Layout
 Header
 -----------------
 Petitions list. Dropdown.
+See [causes list](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui.wiki/Change.org.md#3-get-an-opened-petitions-list-by-offering-sign-button).
 
 Elements:
 - List: Petitions (one page).
@@ -190,6 +191,7 @@ Events:
 Signer data form & petition search bar
 ----------------------
 Load petition url from Change.org API, while prepares *authorization key* with signer data form.
+See widget builder [javascript source](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui.wiki/Change.org.md#4-show-signing-form-for-a-single-petition-first-go-to-point-5-to-signin-user).
 
 Elements:
 - Form: SignerData {email, firstName...}
