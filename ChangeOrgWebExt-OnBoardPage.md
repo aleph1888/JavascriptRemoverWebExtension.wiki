@@ -40,18 +40,15 @@ Just as commanded above, cloned [engine/change-js-api](https://notabug.org/aleph
 # Background
  [engine/background.js](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui/engine/background.js)
 ## Actions provided:
+### List petitions.
+**Input** {page limits}
 ### Load petition.
  **Input** *{signer data, petition url}* **Does**: *{API query to change.org server}* **Output** *{Authorization key for given petition, petition sign form data}*.
 ### Sign petition.
  **Input** *{signer authorization key for given petition, petition id}*
 
-# Load Bar UI Content
- [engine/contentscript](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui/engine/contentscript.js)
-- [loadbar/ui.html](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui/loadbar/ui.html)
--[loadbar/ui.css](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui/loadbar/ui.css)
-- [loadbar/ui.js](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui/loadbar/ui.js)
-
-## Blocks:
+# Network actions:
+[Change.org API Reference](https://github.com/change/api_docs/blob/master/v1/documentation/index.md)
 
 ### Load petitions list.
 
@@ -136,6 +133,13 @@ auth.authorize();
 // {"auth_key":"YOUR_AUTH_KEY","petition_id":1234567,"requester_email":"...","source":"...","source_description":"...","status":"granted","result":"success"}
 // {"result":"failure","messages":["user has already signed the petition"]}
 ```
+
+
+# Load Bar UI Content
+ [engine/contentscript.js](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui/engine/contentscript.js)
+- [loadbar/ui.html](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui/loadbar/ui.html)
+-[loadbar/ui.css](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui/loadbar/ui.css)
+- [loadbar/ui.js](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui/loadbar/ui.js)
 
 # Port transmision sequence
 
