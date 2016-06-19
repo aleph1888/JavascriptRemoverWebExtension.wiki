@@ -137,14 +137,18 @@ Just as commanded above, cloned [engine/change-js-api]https://notabug.org/aleph/
 
 *ChangeOrgWebExt* - Ports
 -----------------------------
-*** Background
+# Background
  [engine/background.js](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui/engine/background.js)
- Actions provided:
- # Load petition. Input {signer data, petition url} Does: API query to change.org server Output {Authorization key for given petition, petition sign form data}.
- # Sign petition. Input {signer authorization key for given petition, petition id}
+## Actions provided:
+### Load petition.
+ **Input** *{signer data, petition url}* **Does**: *{API query to change.org server}* **Output** *{Authorization key for given petition, petition sign form data}*.
+### Sign petition.
+ **Input** *{signer authorization key for given petition, petition id}*
 
-*** Load Bar UI Content
+# Load Bar UI Content
  [engine/contentscript](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui/engine/contentscript.js)
- Actions provided:
- # Load petition form. Input {Signer data form, petition url, submit button}
- # Sign petition form. Input {signer authorization key, petition signin form, submit}
+## Actions provided:
+### Load petition form.
+ **Input** *{Signer data form, petition url, submit button}*
+### Sign petition form. 
+**Input** *{signer authorization key, petition signin form, submit}*
