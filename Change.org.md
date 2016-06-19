@@ -113,9 +113,10 @@ Say hello on [Change.org developers's forum](https://groups.google.com/forum/#!f
 ---------------------
  or higher by picking proper manifest.json in your browser on url: 'about:debugging#addons'. 
 
-Basic on WebExtensions
+Basic on WebExtensions applied to *ChangeOrgWebExt*
 ==============================
-Port
+
+WebExtensions Port
 -----------
 A <code>Port</code> object provides a dedicated messaging channel between two specific endpoints.</p>
 
@@ -129,3 +130,21 @@ A <code>Port</code> object provides a dedicated messaging channel between two sp
 
 <p>You create a <code>Port</code> object by calling <a href="/en-US/docs/Mozilla/Add-ons/WebExtensions/API/Runtime/connect" title="Attempts to connect listeners within an extension (such as the background page), or other extensions. This is useful for content scripts connecting to their extension processes and extension communication."><code>runtime.connect()</code></a> or, if you are connecting to content scripts running in a tab, by calling <a href="/en-US/docs/Mozilla/Add-ons/WebExtensions/API/Tabs/connect" title="Connects to the content script(s) in the specified tab. The runtime.onConnect event is fired in each content script running in the specified tab for the current extension. For more details, see content script messaging."><code>tabs.connect()</code></a>.</p>
  You create a Port object by calling [runtime.connect()](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/Runtime/connect) or, if you are connecting to content scripts running in a tab, by calling [tabs.connect()](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/Tabs/connect). <p>The other end can listen for the new port using <a href="/en-US/docs/Mozilla/Add-ons/WebExtensions/API/Runtime/onConnect" title="Fired when a connection is made from either an extension process or a content script."><code>runtime.onConnect</code></a> for intra-extension ports, or <a href="/en-US/docs/Mozilla/Add-ons/WebExtensions/API/Runtime/onConnectExternal" title="Fired when a connection is made from another extension."><code>runtime.onConnectExternal</code></a> for extension-to-extension or page-to-extension ports.</p>
+
+*ChangeOrgWebExt* - ChangeJS API
+------------------------------
+Just as commanded above, cloned [engine/change-js-api]https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui/engine/change-js-api). ***TODO: Could use it as ''git submodule''!***
+
+*ChangeOrgWebExt* - Ports
+-----------------------------
+*** Background
+ [engine/background.js](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui/engine/background.js)
+ Actions provided:
+ # Load petition. Input {signer data, petition url} Does: API query to change.org server Output {Authorization key for given petition, petition sign form data}.
+ # Sign petition. Input {signer authorization key for given petition, petition id}
+
+*** Load Bar UI Content
+ [engine/contentscript](https://notabug.org/aleph/ChangeOrgWebExt/src/changedotorg/change.org-inpage-toolbar-ui/engine/contentscript.js)
+ Actions provided:
+ # Load petition form. Input {Signer data form, petition url, submit button}
+ # Sign petition form. Input {signer authorization key, petition signin form, submit}
