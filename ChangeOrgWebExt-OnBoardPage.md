@@ -15,6 +15,17 @@ See: [petitionGET(objSignatureData)](https://notabug.org/aleph/ChangeOrgWebExt/c
 
 Basic on WebExtensions applied to *ChangeOrgWebExt*
 ==============================
+WebExtensions
+---------------------
+ a new browser extension API. The goals of this API are:
+
+    Porting add-ons to and from other browsers should be easier.
+    Reviewing add-ons for addons.mozilla.org should be easier.
+    WebExtensions must be compatible with multiprocess Firefox (Electrolysis).
+    Changes to Firefox's internal code should be less likely to break add-ons.
+    WebExtensions should be easier to use than the existing Firefox XPCOM/XUL APIs.
+
+https://wiki.mozilla.org/WebExtensions
 
 WebExtensions Port
 -----------
