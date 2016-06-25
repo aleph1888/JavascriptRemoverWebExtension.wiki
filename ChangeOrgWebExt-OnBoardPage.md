@@ -27,6 +27,8 @@ WebExtensions
 
 https://wiki.mozilla.org/WebExtensions
 
+https://developer.chrome.com/extensions
+
 WebExtensions Port
 -----------
 A <code>Port</code> object provides a dedicated messaging channel between two specific endpoints.</p>
